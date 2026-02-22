@@ -4,8 +4,8 @@ This is an New Project and Its and Created from Apna College Demo
 
 # Tutor
 
-Shradda Khapra
+Shradda Khapra.
 
 # Student
 
-Utkarsh Newadkar
+Utkarsh Newadkar.
